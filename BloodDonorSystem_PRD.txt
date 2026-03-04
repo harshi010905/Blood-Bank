@@ -1,0 +1,120 @@
+bloodlink - Product Requirements Document (PRD)
+============================================================
+
+1. Introduction
+---------------
+bloodlink is a web-based platform designed to connect blood donors, blood banks, hospitals, doctors, and administrators. The system streamlines blood donation, inventory management, emergency requests, and community engagement, ensuring efficient and reliable access to blood and related information.
+
+2. Product Vision & Goals
+-------------------------
+- Facilitate easy registration and management for donors, blood banks, hospitals, and doctors.
+- Enable quick search and discovery of blood donors and blood banks by various criteria.
+- Support emergency and daily blood requirement postings and fulfillment.
+- Provide a communication channel between admins and users.
+- Foster a knowledge-sharing community through doctor articles and educational content.
+
+3. User Roles & Needs
+---------------------
+- **Donor:** Register, manage profile, set availability, respond to requests, receive messages.
+- **Blood Bank:** Register, manage profile, update blood inventory, respond to requests.
+- **Hospital:** Register, manage profile, update blood inventory, post/view requirements.
+- **Doctor:** Register, manage profile, post articles, share knowledge.
+- **Admin:** Manage all entities, send bulk messages, oversee system operations.
+
+4. Core Features & Functionalities
+----------------------------------
+
+### 4.1 User Registration & Authentication
+- Multi-role registration (Donor, Blood Bank, Hospital, Doctor) with role-specific forms.
+- Username availability check during registration.
+- Secure login and logout for all users.
+- Password change functionality with old password verification.
+
+### 4.2 Profile Management
+- Edit and update personal/organizational details post-registration.
+- Role-specific profile fields (e.g., blood group for donors, available units for banks/hospitals).
+
+### 4.3 Search & Discovery
+- Search for donors by blood group and location (district, area, etc.).
+- Search for blood banks by blood group and location, with available units display.
+- Advanced search with multiple filters (blood group, district, area, zip code).
+
+### 4.4 Blood Inventory & Availability
+- Blood banks and hospitals can update available units for each blood group.
+- Donors can set and update their availability status.
+
+### 4.5 Emergency & Daily Blood Requirements
+- Users can post urgent blood requirements with details (blood group, units, contact info, date).
+- All users can view a list of current day’s blood requirements.
+
+### 4.6 Messaging & Communication
+- Admins can send bulk messages to selected users (e.g., all donors).
+- Donors can view messages sent to them by the admin.
+
+### 4.7 Doctor Community & Articles
+- Doctors can post articles or advice for the community.
+- All users can read articles posted by doctors.
+
+### 4.8 Admin Management
+- Admins can add or delete blood banks, hospitals, and doctors.
+- Admin dashboard for managing users, viewing system status, and sending bulk messages.
+
+### 4.9 Educational Content
+- Informational pages about blood, its components, blood groups, and the importance of donation.
+
+### 4.10 Security & Validation
+- Client-side validation for all forms.
+- Secure session management and role-based access control.
+
+### 4.11 User Experience Enhancements
+- Calendar widgets for date selection.
+- Responsive navigation menus based on user role and login status.
+
+### 4.12 Database & Data Integrity
+- Centralized relational database for all user, profile, inventory, request, and messaging data.
+- Role-based data access and management.
+
+5. User Journeys & Flows
+------------------------
+- **Registration:** User selects role, fills out form, checks username, submits, and is added to the system.
+- **Login:** User enters credentials, system authenticates, and redirects to the appropriate dashboard.
+- **Profile Management:** User edits and saves profile details; changes are reflected in the database.
+- **Search:** User enters search criteria, system displays matching donors or blood banks.
+- **Emergency Posting:** User submits a blood requirement; it is visible to all relevant users.
+- **Bulk Messaging:** Admin selects users, composes message, and sends; recipients see messages in their inbox.
+- **Doctor Articles:** Doctor posts an article; all users can read it.
+
+6. Non-Functional Requirements
+------------------------------
+- **Performance:** System should handle multiple concurrent users efficiently.
+- **Security:** All sensitive data (passwords, sessions) must be securely managed.
+- **Scalability:** Database and application should support growth in users and data.
+- **Reliability:** System should be available and recover gracefully from errors.
+
+7. Acceptance Criteria
+----------------------
+- All user roles can register, log in, and manage their profiles.
+- Search and discovery features return accurate, relevant results.
+- Blood inventory and availability are up-to-date and editable by authorized users.
+- Emergency and daily requirements can be posted and are visible to all users.
+- Messaging system allows admins to reach users and users to receive messages.
+- Doctor articles are postable and readable by all.
+- All forms are validated client-side and server-side.
+- System enforces role-based access and session security.
+
+8. Constraints & Business Rules
+-------------------------------
+- Only admins can add or delete blood banks, hospitals, and doctors.
+- Only logged-in users can post requirements or edit profiles.
+- Donor availability and blood inventory must be kept current for accurate search results.
+
+9. Glossary
+------------
+- **Donor:** Individual willing to donate blood.
+- **Blood Bank:** Organization that stores and manages blood units.
+- **Hospital:** Medical institution that may request or store blood.
+- **Doctor:** Medical professional who can contribute articles and advice.
+- **Admin:** System administrator with full management privileges.
+
+---
+End of Document 
